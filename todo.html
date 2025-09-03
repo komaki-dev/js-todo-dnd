@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>ToDoリスト ～JS～</title>
+</head>
+<body>
+    <div id="editModal" class="modal hidden">
+        <div class="modal-content">
+            <p>メモとタグの変更</p>
+            <input type="text" id="editTaskInput">
+            <button id="saveBtn">変更する</button>
+            <button id="cancelBtn">変更をやめる</button>
+        </div>
+    </div>
+    <h1>ToDoリスト ～JS～</h1>
+    <h2>タスク一覧</h2>
+    <input type="text" id="taskInput" placeholder="やること">
+    <button id="addBtn">追加</button>
+
+    <ul id="taskList"></ul>
+
+</body>
+<script type="text/javascript" src="./todo.js"></script>
+</html>
